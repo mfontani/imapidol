@@ -1,6 +1,6 @@
 module github.com/mfontani/imapidol
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/adrg/xdg v0.4.0
@@ -13,5 +13,5 @@ require (
 require (
 	github.com/emersion/go-sasl v0.0.0-20220912192320-0145f2c60ead // indirect
 	golang.org/x/sys v0.5.0 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
